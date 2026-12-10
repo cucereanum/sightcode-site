@@ -1,0 +1,110 @@
+---
+import '@fontsource/dotgothic16/latin-400.css';
+import '@fontsource/manrope/latin-400.css';
+import '@fontsource/manrope/latin-600.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+// Astro passes Markdown frontmatter as `frontmatter`; .astro pages pass props.
+const fm = (Astro.props as any).frontmatter ?? Astro.props;
+const title: string = fm.title;
+const description: string = fm.description ?? 'SightCode: find the angle, read the code.';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href={base}><span class="s">Sight</span><span class="c">Code</span></a>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <a href={base}>Home</a>
+      <span aria-hidden="true">·</span>
+      <a href={`${base}privacy/`}>Privacy policy</a>
+      <span aria-hidden="true">·</span>
+      <span class="jp">視点 · 暗号</span>
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --bg0: #010604;
+    --bg1: #04170e;
+    --bg2: #0b3a22;
+    --green: #2fd27a;
+    --text: #e6f2ea;
+    --muted: #9db8a8;
+    --line: rgba(47, 210, 122, 0.22);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg0); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(160deg, var(--bg0) 0%, var(--bg1) 62%, var(--bg2) 100%) fixed;
+    color: var(--text);
+    font-family: 'Manrope', system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    display: flex;
+    flex-direction: column;
+  }
+  header, main, footer {
+    width: 100%;
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+  header { padding-top: 1.5rem; }
+  main { flex: 1; padding-bottom: 3rem; }
+  .brand {
+    font-family: 'DotGothic16', monospace;
+    font-size: 1.5rem;
+    text-decoration: none;
+    letter-spacing: 0.04em;
+  }
+  .brand .s { color: #fff; }
+  .brand .c { color: var(--green); }
+  h1, h2, h3 {
+    font-family: 'DotGothic16', monospace;
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: 0.02em;
+  }
+  h1 { font-size: 2.2rem; margin: 2.5rem 0 0.5rem; }
+  h2 { font-size: 1.35rem; color: var(--green); margin: 2.5rem 0 0.75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+  a { color: var(--green); }
+  a:hover { color: #fff; }
+  strong { color: #fff; font-weight: 600; }
+  ul { padding-left: 1.25rem; }
+  li { margin: 0.3rem 0; }
+  li::marker { color: var(--green); }
+  footer {
+    padding-top: 1.25rem;
+    padding-bottom: 2rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.9rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  footer a { color: var(--muted); }
+  footer a:hover { color: var(--green); }
+  .jp { font-family: 'DotGothic16', monospace; }
+</style>
