@@ -15,7 +15,7 @@ SightCode is a puzzle game for Android and iOS made by Marius Cucereanu ("we", "
 - No account, no sign-in, no ads, no in-app purchases.
 - Your progress and settings stay on your device.
 - If you leave **Share usage data** on, the game sends anonymous gameplay statistics (for example, how long a level took) so we can make the puzzles better. It is never linked to your name, email or any account.
-- You can turn this off at any time in **Settings → Share usage data**. Once it is off, the game stops sending anything at all.
+- You can turn this off at any time in **Settings → Share usage data**. Once it is off, the game stops sending usage data at all.
 - We do not sell or share your data, and we do not use it for advertising.
 
 ## What stays on your device
@@ -58,6 +58,10 @@ Only to understand how the game is played and to improve it: which levels are to
 
 For players in the European Economic Area, the United Kingdom and Switzerland, our legal basis is our legitimate interest in improving the game (Article 6(1)(f) GDPR). Because the data does not identify you and you can switch it off at any time, we believe this interest is not overridden by your rights.
 
+## This page
+
+When you open **Settings → Privacy policy**, the game loads this page from GitHub Pages, the same way a browser would. GitHub receives your IP address and browser details to serve it, as with any website, under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). The page uses no cookies, scripts or trackers.
+
 ## Who receives it
 
 - **PostHog** (PostHog Inc.) processes the usage data on our behalf as our analytics provider, on servers in the European Union (Frankfurt, Germany). PostHog's privacy policy: <https://posthog.com/privacy>.
@@ -69,7 +73,7 @@ Usage data is kept for up to 12 months, then deleted.
 
 ## Your choices and rights
 
-- **Turn it off:** Settings → Share usage data. When it is off, the game does not start the analytics software and makes no network requests at all; the game works the same either way.
+- **Turn it off:** Settings → Share usage data. When it is off, the game does not start the analytics software and makes no network requests (except to show this page when you open it); the game works the same either way.
 - **Start fresh:** uninstalling the game deletes the random identifier and all local data.
 - **Your rights:** depending on where you live (for example under the GDPR, UK GDPR or California law), you may have the right to access, correct, delete or object to the processing of your data, and to complain to your local data protection authority. Because the usage data is not linked to you, we usually cannot tell which records are yours; if you contact us, we will help where we can.
 
@@ -79,7 +83,7 @@ SightCode is not directed at children under 13 (or the minimum age in your count
 
 ## Platform notes
 
-- **Android:** the game requests only the Internet permission, used for the usage data above. It does not use the Android advertising ID.
+- **Android:** the game requests only the Internet permission, used for the usage data above and to show this page. It does not use the Android advertising ID.
 - **iOS:** the game does not use the advertising identifier (IDFA) and does not track you across apps or websites, so it does not ask for tracking permission.
 
 ## Changes to this policy
