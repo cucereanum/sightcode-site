@@ -80,7 +80,7 @@ SightCode is not directed at children under 13 (or the minimum age in your count
 ## Platform notes
 
 - **Android:** the game requests only the Internet permission, used for the usage data above. It does not use the Android advertising ID.
-- **iOS:** the game does not use the advertising identifier (IDFA) and does not track you across apps or websites, so it does not ask for tracking permission. [CONFIRM WHEN THE iOS VERSION SHIPS.]
+- **iOS:** the game does not use the advertising identifier (IDFA) and does not track you across apps or websites, so it does not ask for tracking permission.
 
 ## Changes to this policy
 
