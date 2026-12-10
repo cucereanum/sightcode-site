@@ -60,7 +60,7 @@ For players in the European Economic Area, the United Kingdom and Switzerland, o
 
 ## This page
 
-When you open **Settings → Privacy policy**, the game loads this page from GitHub Pages, the same way a browser would. GitHub receives your IP address and browser details to serve it, as with any website, under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). The page uses no cookies, scripts or trackers.
+When you open **Settings → About → Privacy policy**, the game loads this page from GitHub Pages, the same way a browser would. GitHub receives your IP address and browser details to serve it, as with any website, under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). The page uses no cookies, scripts or trackers.
 
 ## Who receives it
 
