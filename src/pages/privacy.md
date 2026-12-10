@@ -8,7 +8,7 @@ description: What the SightCode game collects, why, and how to turn it off.
 
 **Last updated:** [DATE]
 
-SightCode is a puzzle game for Android and iOS made by [DEVELOPER NAME] ("we", "us"). This policy explains what the game collects, why, and the choices you have. It applies to both the Android and iOS versions; where they differ, this policy says so.
+SightCode is a puzzle game for Android and iOS made by Marius Cucereanu ("we", "us"). This policy explains what the game collects, why, and the choices you have. It applies to both the Android and iOS versions; where they differ, this policy says so.
 
 ## In short
 
@@ -88,6 +88,5 @@ If we change what the game collects, we will update this page and the "Last upda
 
 ## Contact
 
-[DEVELOPER NAME]  
-[CONTACT EMAIL]  
-[POSTAL ADDRESS — optional; some stores or EU users may need one]
+Marius Cucereanu  
+[cucereanumdev@gmail.com](mailto:cucereanumdev@gmail.com)
