@@ -26,8 +26,13 @@ If the repo gets another name, change `base` in `astro.config.mjs`. With a custo
 
 ## Before the first release
 
-- **Location:** the PostHog project currently stores city, postal code and coordinates from the IP (`$geoip_*`). Turn the GeoIP transformation off or limit it to country (PostHog → Data pipeline → Transformations); the policy says country only.
 - **iOS:** confirm the "Platform notes" line once the iOS app ships, and that it sends the same events (SightCode `ANALYTICS.md`).
+
+## PostHog project settings the policy relies on
+
+- **Discard client IP data**: on (project setting `anonymize_ips`).
+- **GeoIP transformation**: off (Data pipeline → Transformations). Turning it back on stores city, postal code and coordinates; the policy would then have to say so.
+- Session replay, autocapture, heatmaps: not used by the apps.
 
 ## Keeping it true
 

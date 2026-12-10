@@ -48,9 +48,9 @@ Each event can include the level number, the time spent on the level, the number
 
 **A random identifier.** The analytics software creates a random ID the first time it starts and keeps it in the app's storage. It lets us count how many players reach each level without knowing who they are. It is not your advertising ID or any other device identifier, and it is not shared with other apps. Uninstalling the game removes it; reinstalling creates a new one.
 
-**Approximate location.** Our analytics provider uses the IP address of each request to estimate your country, then discards the IP address. We do not store IP addresses.
+**No location.** Like any internet request, the usage data reaches our analytics provider from your IP address. The IP address is discarded on arrival: it is not stored and not used to work out where you are.
 
-**What we never collect:** your name, email, phone number, contacts, photos, precise location, advertising ID, or anything you type outside the game's code entry. The game has no session recording, no screen capture and no automatic tracking of what you tap.
+**What we never collect:** your name, email, phone number, contacts, photos, location, advertising ID, or anything you type outside the game's code entry. The game has no session recording, no screen capture and no automatic tracking of what you tap.
 
 ## Why we use it
 
