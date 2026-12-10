@@ -26,8 +26,7 @@ If the repo gets another name, change `base` in `astro.config.mjs`. With a custo
 
 ## Before the first release
 
-- Set `[DATE]` in `src/pages/privacy.md` to the day the policy goes live.
-- **Location:** the PostHog project currently stores city, postal code and coordinates from the IP (`$geoip_*`). Turn the GeoIP transformation off or limit it to country (PostHog → Data pipeline → Transformations) and delete `[AND CITY — see README]`; or keep city-level data and write "country and city".
+- **Location:** the PostHog project currently stores city, postal code and coordinates from the IP (`$geoip_*`). Turn the GeoIP transformation off or limit it to country (PostHog → Data pipeline → Transformations); the policy says country only.
 - **iOS:** confirm the "Platform notes" line once the iOS app ships, and that it sends the same events (SightCode `ANALYTICS.md`).
 
 ## Keeping it true
