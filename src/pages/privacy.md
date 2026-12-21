@@ -86,6 +86,10 @@ SightCode is not directed at children under 13 (or the minimum age in your count
 - **Android:** the game requests only the Internet permission, used for the usage data above and to show this page. It does not use the Android advertising ID.
 - **iOS:** the game does not use the advertising identifier (IDFA) and does not track you across apps or websites, so it does not ask for tracking permission.
 
+## Open-source licences
+
+The fonts and libraries the game is built with, and their licences, are listed on the [open-source licences](../licences/) page. The same licence texts ship inside the app.
+
 ## Changes to this policy
 
 If we change what the game collects, we will update this page and the "Last updated" date before the new version of the game is released.

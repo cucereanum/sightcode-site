@@ -1,0 +1,79 @@
+---
+import Page from '../layouts/Page.astro';
+// The same texts ship inside the Android app (assets/licences/); keep both copies in step.
+import ofl16 from '../licences/OFL-DotGothic16.txt?raw';
+import oflManrope from '../licences/OFL-Manrope.txt?raw';
+import apache from '../licences/Apache-2.0.txt?raw';
+import mit from '../licences/MIT-PostHog.txt?raw';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+const components = [
+  { name: 'DotGothic16', owner: '© 2020 The DotGothic16 Project Authors', licence: 'SIL Open Font License 1.1', text: 'ofl-dotgothic16' },
+  { name: 'Manrope', owner: '© 2019 The Manrope Project Authors', licence: 'SIL Open Font License 1.1', text: 'ofl-manrope' },
+  { name: 'Android Jetpack (AndroidX, Compose, Navigation, DataStore, Core Splashscreen)', owner: '© The Android Open Source Project', licence: 'Apache License 2.0', text: 'apache-2-0' },
+  { name: 'Kotlin, kotlinx.coroutines, kotlinx.serialization', owner: '© JetBrains s.r.o. and Kotlin Programming Language contributors', licence: 'Apache License 2.0', text: 'apache-2-0' },
+  { name: 'PostHog Android SDK', owner: '© PostHog Inc.', licence: 'MIT License', text: 'mit-posthog' },
+  { name: 'OkHttp, Okio, Curtains', owner: '© Square, Inc.', licence: 'Apache License 2.0', text: 'apache-2-0' },
+  { name: 'Gson', owner: '© Google Inc.', licence: 'Apache License 2.0', text: 'apache-2-0' },
+];
+
+const texts = [
+  { id: 'ofl-dotgothic16', title: 'SIL Open Font License 1.1 (DotGothic16)', body: ofl16 },
+  { id: 'ofl-manrope', title: 'SIL Open Font License 1.1 (Manrope)', body: oflManrope },
+  { id: 'apache-2-0', title: 'Apache License 2.0', body: apache },
+  { id: 'mit-posthog', title: 'MIT License (PostHog Android SDK)', body: mit },
+];
+---
+<Page title="SightCode Open-Source Licences" description="The fonts and libraries the SightCode game is built with, and their licences.">
+  <h1>Open-source licences</h1>
+  <p>
+    SightCode is built with the fonts and libraries below. The same licence texts ship inside the app.
+    See also the <a href={`${base}privacy/`}>privacy policy</a>.
+  </p>
+
+  <h2>Components</h2>
+  <ul class="components">
+    {components.map((c) => (
+      <li>
+        <strong>{c.name}</strong><br />
+        <span class="meta">{c.owner} · <a href={`#${c.text}`}>{c.licence}</a></span>
+      </li>
+    ))}
+    <li>
+      <strong>Google Play In-App Review, Google Play services</strong><br />
+      <span class="meta">
+        © Google LLC · not open source. Used under the
+        <a href="https://developer.android.com/guide/playcore/license">Play Core Software Development Kit Terms of Service</a>
+        and the <a href="https://developer.android.com/studio/terms">Android Software Development Kit License</a>.
+      </span>
+    </li>
+  </ul>
+
+  <h2>Licence texts</h2>
+  {texts.map((t) => (
+    <details id={t.id}>
+      <summary>{t.title}</summary>
+      <pre>{t.body}</pre>
+    </details>
+  ))}
+</Page>
+
+<style>
+  .components li { margin: 0.9rem 0; }
+  .meta { color: var(--muted); font-size: 0.92rem; }
+  details {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    margin: 0.75rem 0;
+    padding: 0.6rem 0.9rem;
+  }
+  summary { cursor: pointer; font-weight: 600; color: #fff; }
+  pre {
+    white-space: pre-wrap;
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: var(--muted);
+    margin: 0.75rem 0 0.25rem;
+  }
+</style>
