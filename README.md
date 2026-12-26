@@ -37,6 +37,6 @@ If the repo gets another name, change `base` in `astro.config.mjs`. With a custo
 
 ## Keeping it true
 
-The licences page lists what the Android app ships. Its texts in `src/licences/` are copies of `app/src/main/assets/licences/` in the Android repo (which also holds `NOTICE.txt`, the same list): when a dependency is added or removed, update both.
+The licences page lists what the Android and iOS apps ship. Its texts in `src/licences/` are copies of `app/src/main/assets/licences/` in the Android repo (which also holds `NOTICE.txt`, the Android list), and of `SightCode/Resources/Fonts/OFL-*.txt` and `SightCode/Resources/Licences/` in the iOS repo: when a dependency or font is added or removed, update the app and this page together.
 
 The policy describes what the apps actually send. Source of truth: `ANALYTICS.md` and `app/.../analytics/PostHogTelemetry.kt` in the Android repo, and the iOS telemetry. When an event, property or provider changes, update `privacy.md` and its "Last updated" date, the Play Data safety form and the App Store privacy label together, before that app version ships.

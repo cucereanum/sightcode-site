@@ -1,28 +1,45 @@
 ---
 import Page from '../layouts/Page.astro';
-// The same texts ship inside the Android app (assets/licences/); keep both copies in step.
+// The same texts ship inside the apps (Android: assets/licences/; iOS: Resources/Fonts/ and Resources/Licences/);
+// keep all copies in step.
 import ofl16 from '../licences/OFL-DotGothic16.txt?raw';
 import oflManrope from '../licences/OFL-Manrope.txt?raw';
+import oflGalmuri from '../licences/OFL-Galmuri14.txt?raw';
 import apache from '../licences/Apache-2.0.txt?raw';
 import mit from '../licences/MIT-PostHog.txt?raw';
+import mitIos from '../licences/MIT-PostHog-iOS.txt?raw';
+import iosThirdParty from '../licences/PostHog-iOS-ThirdParty.txt?raw';
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
 const components = [
-  { name: 'DotGothic16', owner: '© 2020 The DotGothic16 Project Authors', licence: 'SIL Open Font License 1.1', text: 'ofl-dotgothic16' },
+  { name: 'DotGothic16SC (DotGothic16 with added Romanian letters)', owner: '© 2020 The DotGothic16 Project Authors', licence: 'SIL Open Font License 1.1', text: 'ofl-dotgothic16' },
+  { name: 'Galmuri14', owner: '© 2019–2025 Lee Minseo', licence: 'SIL Open Font License 1.1', text: 'ofl-galmuri14' },
   { name: 'Manrope', owner: '© 2019 The Manrope Project Authors', licence: 'SIL Open Font License 1.1', text: 'ofl-manrope' },
-  { name: 'Android Jetpack (AndroidX, Compose, Navigation, DataStore, Core Splashscreen)', owner: '© The Android Open Source Project', licence: 'Apache License 2.0', text: 'apache-2-0' },
+  { name: 'Android Jetpack (AndroidX, Compose, Navigation, DataStore, Core Splashscreen, AppCompat)', owner: '© The Android Open Source Project', licence: 'Apache License 2.0', text: 'apache-2-0' },
   { name: 'Kotlin, kotlinx.coroutines, kotlinx.serialization', owner: '© JetBrains s.r.o. and Kotlin Programming Language contributors', licence: 'Apache License 2.0', text: 'apache-2-0' },
   { name: 'PostHog Android SDK', owner: '© PostHog Inc.', licence: 'MIT License', text: 'mit-posthog' },
+  { name: 'PostHog iOS SDK (includes code from Sentry Cocoa)', owner: '© 2023 PostHog, © 2015 Sentry', licence: 'MIT License', text: 'mit-posthog-ios' },
+  { name: 'libwebp (in the PostHog iOS SDK)', owner: '© 2010 Google Inc.', licence: 'BSD 3-Clause License', text: 'posthog-ios-third-party' },
+  { name: 'PLCrashReporter (in the PostHog iOS SDK)', owner: '© Microsoft Corporation, © 2008–2014 Plausible Labs Cooperative, Inc. and contributors', licence: 'MIT License', text: 'posthog-ios-third-party' },
+  { name: 'PLCrashReporter log encoder (in the PostHog iOS SDK)', owner: '© 2008 Dave Benson, © 2008–2009 Plausible Labs Cooperative, Inc.', licence: 'Apache License 2.0', text: 'apache-2-0' },
+  { name: 'protobuf-c (in the PostHog iOS SDK)', owner: '© 2008–2018 Dave Benson and the protobuf-c authors', licence: 'BSD 2-Clause License', text: 'posthog-ios-third-party' },
+  { name: 'Datadog SDK for iOS (in the PostHog iOS SDK)', owner: '© 2019–present Datadog, Inc.', licence: 'Apache License 2.0', text: 'apache-2-0' },
+  { name: 'GzipSwift (in the PostHog iOS SDK)', owner: '© 2014–2023 1024jp', licence: 'MIT License', text: 'posthog-ios-third-party' },
+  { name: 'Color+HexAndCSSColorNames (in the PostHog iOS SDK)', owner: '© 2018 Black Labs', licence: 'MIT License', text: 'posthog-ios-third-party' },
+  { name: 'SDWebImageWebPCoder (in the PostHog iOS SDK)', owner: '© 2018 Bogdan Poplauschi', licence: 'MIT License', text: 'posthog-ios-third-party' },
   { name: 'OkHttp, Okio, Curtains', owner: '© Square, Inc.', licence: 'Apache License 2.0', text: 'apache-2-0' },
   { name: 'Gson', owner: '© Google Inc.', licence: 'Apache License 2.0', text: 'apache-2-0' },
 ];
 
 const texts = [
-  { id: 'ofl-dotgothic16', title: 'SIL Open Font License 1.1 (DotGothic16)', body: ofl16 },
+  { id: 'ofl-dotgothic16', title: 'SIL Open Font License 1.1 (DotGothic16SC)', body: ofl16 },
+  { id: 'ofl-galmuri14', title: 'SIL Open Font License 1.1 (Galmuri14)', body: oflGalmuri },
   { id: 'ofl-manrope', title: 'SIL Open Font License 1.1 (Manrope)', body: oflManrope },
   { id: 'apache-2-0', title: 'Apache License 2.0', body: apache },
   { id: 'mit-posthog', title: 'MIT License (PostHog Android SDK)', body: mit },
+  { id: 'mit-posthog-ios', title: 'MIT License (PostHog iOS SDK, with code from Sentry Cocoa)', body: mitIos },
+  { id: 'posthog-ios-third-party', title: 'Third-party notices (PostHog iOS SDK)', body: iosThirdParty },
 ];
 ---
 <Page title="SightCode Open-Source Licences" description="The fonts and libraries the SightCode game is built with, and their licences.">
